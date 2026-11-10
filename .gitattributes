@@ -1,0 +1,2 @@
+# keep line endings fixed, so that the SHA-256 of the program is the same on every system
+*.py text eol=lf

@@ -1,0 +1,12 @@
+name: gaussian-three-point
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - pip
+  - pip:
+      - python-flint==0.9.0
+  # for figure_scalar.py and square_dual.py only
+  - numpy=2.5.4
+  - scipy=1.18.1
+  - matplotlib=3.11.2
