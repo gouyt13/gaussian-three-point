@@ -1,0 +1,113 @@
+{
+ "hand_proof_intervals": {
+  "central": [
+   "7/20",
+   "5/4"
+  ],
+  "tail_from": 3
+ },
+ "constants": {
+  "r_triangle": [
+   1.0364824484140063,
+   1.0364824484140067
+  ],
+  "mu": [
+   1.2533141373155001,
+   1.2533141373155006
+  ],
+  "F_a": [
+   0.28318454202130966,
+   0.28318454202130977
+  ],
+  "eta": [
+   0.653986686265376,
+   0.6539866862653763
+  ],
+  "beta": [
+   0.8006260472798551,
+   0.8006260472798553
+  ],
+  "z_star": [
+   1.1539866862653758,
+   1.1539866862653763
+  ],
+  "theta_1": [
+   0.6745056309315172,
+   0.6745056309315174
+  ],
+  "chi_coefficients": [
+   [
+    1.0034359437588705,
+    1.003435943758871
+   ],
+   [
+    -1.6155597093252791,
+    -1.6155597093252787
+   ],
+   [
+    0.4217533383073769,
+    0.421753338307377
+   ]
+  ],
+  "chi_at_lo": [
+   -0.020771656846009044,
+   -0.020771656846009037
+  ],
+  "chi_at_hi": [
+   -0.02982763622598633,
+   -0.029827636225986325
+  ],
+  "tail_bound_at_T": [
+   0.21703668730151987,
+   0.21703668730151993
+  ],
+  "checks": {
+   "identities": true,
+   "majorant_z_le_minus1": true,
+   "eps_0_positive": true,
+   "eps_pi_positive": true,
+   "theta1_below_pi_over_3": true,
+   "f_0_positive": true,
+   "chi_convex_negative_at_ends": true,
+   "r_triangle_inside": true,
+   "tail_below_F_a": true
+  },
+  "ok": true
+ },
+ "left": {
+  "interval": [
+   "0",
+   "7/20"
+  ],
+  "panels": 4000,
+  "upper": 0.25859681328181766,
+  "ok": true
+ },
+ "right": {
+  "interval": [
+   "5/4",
+   "3"
+  ],
+  "step": "1/1000",
+  "panels": 3000,
+  "intervals": 1750,
+  "least_margin_at": 1.25,
+  "least_margin_lower": 0.003275673814443085,
+  "ok": true
+ },
+ "k_enclosures": {
+  "total": 5254000,
+  "containing_zero": 0
+ },
+ "seconds": 14.042041778564453,
+ "arb_precision_bits": 80,
+ "environment": {
+  "utc": "2026-11-23T16:08:28+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.12.16",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "program_sha256": "e271720fb16f6af50b08fe6ccb4e4b2e6654f43fe0d6ac0a9b4a84ee40306991"
+ },
+ "all_checks_pass": true
+}
